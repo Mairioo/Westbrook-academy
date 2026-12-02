@@ -1,5 +1,5 @@
-// const form = document.querySelector("#sign-up-form")
-const submit_btn = document.querySelector("#submit-btn")
+const language_switch = document.querySelector("#language-switch")
+
 document.addEventListener("DOMContentLoaded", () => {
     let hidden_elements = document.querySelectorAll(".content-to-show")
     const observer = new IntersectionObserver((entries, observer) => {
@@ -18,11 +18,6 @@ document.addEventListener("DOMContentLoaded", () => {
     hidden_elements.forEach(el => observer.observe(el))
 })
 
-// form.addEventListener("submit", (event) => {
-//     event.preventDefault()
-
-//     const formData = new FormData(event.target)
-//     const workableData = Object.fromEntries(formData.entries())
-//     console.log(workableData)
-//     form.reset()
-// })
+language_switch.addEventListener("click", () => {
+    window.location.href = "spanish.html"
+})
